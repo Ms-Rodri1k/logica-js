@@ -11,3 +11,12 @@ Segunda aula houve o ensino de tipos de dados
 
 Ex.: String, Number, Booleano 
 
+
+
+
+
+
+Quarta aula de logica de programacao em js 
+Houve estudos sobre tipos de dados como por exemplo:
+array, objetos.
+
