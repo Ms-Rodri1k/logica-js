@@ -41,4 +41,5 @@ console.log(Boolean(1)) // true
 console.log(Boolean("Hello")) // true
 console.log(Boolean([])) // true
 console.log(Boolean({})) // true
-console.log(Boolean(function() {})) // true
+console.log(Boolean(function() {})) // true]
+console.log(Boolean(true)) // true
